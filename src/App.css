@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Container Styling */
+.container {
+  background: #1e1e1e;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(255, 107, 107, 0.2);
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+  transition: 0.3s;
+}
+
+h1 {
+  font-size: 2.2rem;
+  color: #ff6b6b;
+  margin-bottom: 30px;
+  text-shadow: 0 0 5px #ff6b6b;
+}
+
+/* Dice Image */
+.dice {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 30px;
+  border-radius: 12px;
+  background: #000;
+  padding: 10px;
+  box-shadow: 0 0 20px rgba(255, 107, 107, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.dice.rolling {
+  animation: roll 1s ease-in-out;
+}
+
+@keyframes roll {
+  0% { transform: rotate(0); }
+  25% { transform: rotate(90deg); }
+  50% { transform: rotate(180deg); }
+  75% { transform: rotate(270deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Button Styling */
+button {
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  background: #ff6b6b;
+  color: #111;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+  margin: 0 auto;
+  display: block;
+}
+
+button:hover {
+  background: #e85d5d;
+  box-shadow: 0 8px 20px rgba(255, 107, 107, 0.6);
+}
+
+button:disabled {
+  background: #444;
+  color: #999;
+  cursor: not-allowed;
+  box-shadow: none;
+}
